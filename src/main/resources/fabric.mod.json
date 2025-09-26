@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "experience-percentage",
+	"version": "${version}",
+	"name": "Experience Percentage",
+	"description": "Experience Percentage Mod add a percentage to the experience bar to show how full it is.",
+	"authors": [
+		"etotyoma"
+	],
+	"contact": {
+	},
+	"license": "LGPL-3.0",
+	"icon": "assets/experience-percentage/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"info.etotyoma.experiencepercentage.ExperiencePercentage"
+		]
+	},
+	"mixins": [
+		"experience-percentage.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
